@@ -1,0 +1,4 @@
+project: PROJECT
+target: fuzz_layers
+cmds:
+- cmd: /out/fuzz_layers
