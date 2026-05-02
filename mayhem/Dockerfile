@@ -15,7 +15,7 @@
 ################################################################################
 
 FROM gcr.io/oss-fuzz-base/base-builder-go
-COPY . gopacket
+COPY . $GOPATH/src/github.com/google/gopacket
 
 COPY mayhem/build.sh $SRC/
 WORKDIR $SRC
