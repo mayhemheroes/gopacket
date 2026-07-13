@@ -1,0 +1,5 @@
+project: gopacket
+target: fuzz_layers
+cmds:
+  - cmd: /mayhem/fuzz_layers
+    libfuzzer: true
